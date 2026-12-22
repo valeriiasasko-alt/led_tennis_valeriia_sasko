@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<truthTable>
+  <variables>
+    <variable name="Q2"/>
+    <variable name="Q1"/>
+    <variable name="Q0"/>
+    <variable name="DIR"/>
+  </variables>
+  <results>
+    <result>
+      <name>P2</name>
+      <values class="BoolTable">0101010110101010</values>
+    </result>
+    <result>
+      <name>P1</name>
+      <values class="BoolTable">0101101001011010</values>
+    </result>
+    <result>
+      <name>P0</name>
+      <values class="BoolTable">0110011001100110</values>
+    </result>
+    <result>
+      <name>EDGE</name>
+      <values class="BoolTable">0000000000000011</values>
+    </result>
+    <result>
+      <name>EA</name>
+      <values class="BoolTable">0000000000000001</values>
+    </result>
+    <result>
+      <name>EB</name>
+      <values class="BoolTable">0000000000000010</values>
+    </result>
+  </results>
+</truthTable>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<truthTable>
+  <variables>
+    <variable name="S3"/>
+    <variable name="S0"/>
+    <variable name="WIN"/>
+    <variable name="ZERO"/>
+    <variable name="RUN"/>
+  </variables>
+  <results>
+    <result>
+      <name>NINE</name>
+      <values class="BoolTable">00000000000000000000000011111111</values>
+    </result>
+    <result>
+      <name>WRAP</name>
+      <values class="BoolTable">00000000000000000000000000001111</values>
+    </result>
+    <result>
+      <name>CLR</name>
+      <values class="BoolTable">00110011001100110011001100111111</values>
+    </result>
+    <result>
+      <name>BUSY</name>
+      <values class="BoolTable">01110111011101110111011101110111</values>
+    </result>
+  </results>
+</truthTable>
